@@ -1,3 +1,17 @@
+# XanderBot
+
+![XanderBot cover](../assets/images/xander-bot-cover.png)
+
+## Personal submission note: Maryam Sohail Ahmed
+
+This is my submission copy of the XanderBot class project from Python for AI under Sir Owais Rehmani. My focus while studying it was reliability: which parts are handled by the language model, and which parts are grounded in tools or stored data?
+
+The supervisor handles routing, specialist agents handle conversation, and Python tools handle menu lookup, order validation, discounts and complaint saving. That separation is the strongest design choice. The main limitations are demo data, no user accounts and RAG code that is present but not connected to the agents.
+
+Environment rule: use the backend and frontend `.env.example` files as templates, keep real keys in local `.env` files, and keep the backend and frontend API key values matched.
+
+---
+
 # Xander Bot
 
 A customer support chatbot for Xander Restaurant (a demo restaurant). A FastAPI + LangGraph backend runs the agents, and a Next.js app provides the chat UI.
