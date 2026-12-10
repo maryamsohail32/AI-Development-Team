@@ -1,5 +1,19 @@
 # AI Development Team Agent
 
+![AI Development Team Agent cover](../assets/images/ai-development-team-cover.png)
+
+## Personal submission note: Maryam Sohail Ahmed
+
+This is my submission copy of the AI Agent Development Team class project from Python for AI under Sir Owais Rehmani. I studied it as an evaluation problem as much as a coding tool: the planner defines the work, the developer produces files, and the reviewer provides a separate check before approval.
+
+The limitation I would state clearly in a viva is that generated code is reviewed by reading, not executed or tested by the system. Approval therefore means the reviewer accepted the files, not that runtime correctness has been proven.
+
+Environment rule: PostgreSQL and provider keys belong in `backend/.env`; frontend configuration belongs in `frontend/.env.local`. Real secrets must stay out of Git.
+
+---
+
+# AI Development Team Agent
+
 You describe a Python program, and a team of AI agents plans it, writes it and reviews it. You can watch progress live, read the files, request revisions and download the result as a `.zip`.
 
 ## What it is for
