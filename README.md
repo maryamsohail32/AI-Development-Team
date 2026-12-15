@@ -75,3 +75,28 @@ Python, FastAPI, LangGraph, Next.js, TypeScript, SQLite, PostgreSQL, Groq, Ollam
 
 Maintained by **Maryam Sohail Ahmed**: https://github.com/maryamsohail32
 Original class projects by **Sir Owais Rehmani (MOwais20)**.
+
+
+## Class Project High-Level Design (HLD)
+
+![Class Project HLD](Maryam_Class_Project_HLD.png)
+
+The diagram shows the AI Development Team Agent built in the Python for AI class: the user describes a program in the Next.js frontend, the FastAPI backend invokes the LangGraph Supervisor, and the Planner, Developer and Reviewer sub-agents use the Groq LLM and tools to create and check the code. Projects, tasks and run history are stored in PostgreSQL. The second class project, Xander Bot, follows the same pattern with Menu, Complaint and Offer agents, tools and an SQLite database.
+
+Environment variables and API keys are kept in a local `.env` file and are not pushed to GitHub. Use `.env.example` as the template.
+
+## Class Project Low-Level Design (LLD)
+
+![Class Project LLD](Maryam_Class_Project_LLD.png)
+
+This is the low-level design of the AI Development Team Agent from the Python for AI class. It shows the internal modules and classes, API endpoints, tool schemas, ChatRequest model and PostgreSQL Run table, and step-by-step execution flow through Supervisor, Planner, Developer and Reviewer agents with a fix loop. Xander Bot is included as the second class project.
+
+Security note: `.env` files and API keys are never committed. Copy `.env.example` to `.env` locally and add your own keys.
+
+## Product Requirements and UI/UX Brief
+
+The PRD and UI/UX brief for the class projects is available here: [Maryam_Class_Project_PRD_UIUX.md](Maryam_Class_Project_PRD_UIUX.md) and as a [PDF](Maryam_Class_Project_PRD_UIUX.pdf).
+
+Summary: AI Development Team Agent helps a beginner turn a plain-language idea into project files through Planner, Developer and Reviewer agents, with visible progress, file preview and ZIP download. Xander Bot routes restaurant menu, complaint and offer messages to specialist agents that use tools and stored data. The brief covers the problem, target users, user stories, key flows and wireframe layout notes.
+
+Security note: `.env` files and API keys are never committed.
